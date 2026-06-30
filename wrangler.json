@@ -1,0 +1,10 @@
+{
+  "name": "lagio-osteria-di-mare",
+  "compatibility_date": "2026-06-30",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "./public"
+  }
+}
