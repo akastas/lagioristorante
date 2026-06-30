@@ -4,7 +4,9 @@
   "description": "Website for La Giò Osteria di Mare, Fiumicino",
   "main": "index.html",
   "scripts": {
-    "dev": "npx browser-sync start --server public --files \"public/**/*\""
+    "dev": "npx browser-sync start --server public --files \"public/**/*\"",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "keywords": [
     "restaurant",
@@ -13,5 +15,8 @@
     "osteria"
   ],
   "author": "Antigravity",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.105.0"
+  }
 }
