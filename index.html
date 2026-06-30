@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Scopri La Giò Osteria di Mare a Fiumicino. Cucina di pesce fresco locale, crudi eccezionali e una terrazza vista fiume con tramonti spettacolari. Prenota ora.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.lagioosteriadimare.it/">
+    <meta property="og:title" content="La Giò Osteria di Mare - Fiumicino">
+    <meta property="og:description" content="Cucina di mare autentica, crudi freschi e vista spettacolare sul fiume a Fiumicino. Vivi un'esperienza culinaria indimenticabile.">
+    <meta property="og:image" content="assets/hero.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.lagioosteriadimare.it/">
+    <meta property="twitter:title" content="La Giò Osteria di Mare - Fiumicino">
+    <meta property="twitter:description" content="Cucina di mare autentica, crudi freschi e vista spettacolare sul fiume a Fiumicino. Vivi un'esperienza culinaria indimenticabile.">
+    <meta property="twitter:image" content="assets/hero.png">
+
+    <title>La Giò Osteria di Mare - Fiumicino | Cucina di Pesce e Vista Fiume</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/decor.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lang-it">
+
+    <!-- HEADER & NAVBAR -->
+    <header class="navbar-wrapper">
+        <div class="container navbar-container">
+            <a href="#" class="brand-logo">
+                <span class="brand-title">LA GIÒ</span>
+                <span class="brand-subtitle">OSTERIA DI MARE</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#intro" class="nav-link">
+                    <span class="lang-it">Ristorante</span><span class="lang-en">Restaurant</span>
+                </a>
+                <a href="#areas" class="nav-link">
+                    <span class="lang-it">Ambienti</span><span class="lang-en">Areas</span>
+                </a>
+                <a href="#cuisine" class="nav-link">
+                    <span class="lang-it">Cucina</span><span class="lang-en">Cuisine</span>
+                </a>
+                <a href="#privatization" class="nav-link">
+                    <span class="lang-it">Eventi</span><span class="lang-en">Events</span>
+                </a>
+                <a href="#gallery" class="nav-link">
+                    <span class="lang-it">Galleria</span><span class="lang-en">Gallery</span>
+                </a>
+            </nav>
+
+            <!-- Action buttons -->
+            <div class="nav-actions">
+                <!-- Language Toggle Button -->
+                <button class="lang-toggle-btn" id="langToggle" aria-label="Cambia lingua / Toggle Language">
+                    <span class="lang-it">EN</span><span class="lang-en">IT</span>
+                </button>
+                
+                <!-- Reservation CTA -->
+                <button class="cta-btn reserve-trigger">
+                    <span class="lang-it">Prenota</span><span class="lang-en">Reserve</span>
+                    <svg class="cta-arrow" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Apri menu / Open menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" style="background-image: linear-gradient(rgba(10, 25, 47, 0.4), rgba(10, 25, 47, 0.6)), url('assets/hero.png');">
+        <div class="container hero-container">
+            <div class="hero-badge-logo">
+                <h1 class="hero-logo-text">LA GIÒ</h1>
+                <p class="hero-logo-sub">OSTERIA DI MARE</p>
+                <div class="divider-gold"></div>
+                <p class="hero-logo-loc">FIUMICINO</p>
+            </div>
+            
+            <a href="#intro" class="scroll-indicator" aria-label="Scorri giù / Scroll down">
+                <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 5V19M19 12L12 19L5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- INTRO SECTION -->
+    <section id="intro" class="intro-section">
+        <div class="container intro-container">
+            <div class="intro-content-wrapper">
+                <div class="intro-left">
+                    <p class="section-tag lang-it">FUGA SUL TEVERE</p>
+                    <p class="section-tag lang-en">ESCAPE ON THE TIBER</p>
+                    <h2 class="section-title">
+                        <span class="lang-it">Il mare incontra <span class="h-span">la riva</span></span>
+                        <span class="lang-en">Where the sea meets <span class="h-span">the shore</span></span>
+                    </h2>
+                    
+                    <button class="cta-btn reserve-trigger">
+                        <span class="lang-it">Prenota un Tavolo</span><span class="lang-en">Book a Table</span>
+                        <svg class="cta-arrow" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="intro-right">
+                    <div class="intro-image-container">
+                        <img src="assets/terrazza.png" alt="Terrazza La Giò" class="intro-img">
+                    </div>
+                    <div class="intro-text">
+                        <p class="lang-it">Adagiata sulle sponde del fiume a Fiumicino, a pochi passi dal mare, La Giò Osteria di Mare è un rifugio culinario dove la tradizione marinara incontra l'eleganza contemporanea. Un luogo ideale per staccare la spina e farsi trasportare dal ritmo dell'acqua.</p>
+                        <p class="lang-en">Nestled along the banks of the river in Fiumicino, just steps from the sea, La Giò Osteria di Mare is a culinary haven where maritime tradition meets contemporary elegance. An ideal escape to slow down and let yourself be carried by the gentle flow of the water.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Action Links -->
+            <div class="quick-links-grid">
+                <a href="#cuisine" class="quick-link-card">
+                    <div class="card-header">
+                        <h3 class="lang-it">Menu Gastronomico</h3>
+                        <h3 class="lang-en">Food & Beverage Menu</h3>
+                    </div>
+                    <p class="lang-it">Esplora la nostra selezione di crudi freschissimi e ricette tradizionali rivisitate.</p>
+                    <p class="lang-en">Explore our selection of fresh raw seafood and reimagined traditional recipes.</p>
+                    <div class="quick-link-arrow">
+                        <svg viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                </a>
+
+                <a href="#" class="quick-link-card reserve-trigger">
+                    <div class="card-header">
+                        <h3 class="lang-it">Prenotazioni Online</h3>
+                        <h3 class="lang-en">Online Booking</h3>
+                        <span class="card-badge lang-it">(Fino a 12 persone)</span>
+                        <span class="card-badge lang-en">(Up to 12 people)</span>
+                    </div>
+                    <p class="lang-it">Riserva istantaneamente il tuo tavolo in terrazza o nella sala interna.</p>
+                    <p class="lang-en">Instantly reserve your table on our terrace or in the indoor dining room.</p>
+                    <div class="quick-link-arrow">
+                        <svg viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                </a>
+
+                <a href="#privatization" class="quick-link-card">
+                    <div class="card-header">
+                        <h3 class="lang-it">Gruppi & Privati</h3>
+                        <h3 class="lang-en">Groups & Events</h3>
+                        <span class="card-badge lang-it">(Oltre 12 persone)</span>
+                        <span class="card-badge lang-en">(More than 12 people)</span>
+                    </div>
+                    <p class="lang-it">Pianifica eventi personalizzati o privatizza parzialmente la nostra location.</p>
+                    <p class="lang-en">Plan custom events or partially reserve our location for private parties.</p>
+                    <div class="quick-link-arrow">
+                        <svg viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AREAS / AMBIENTI CAROUSEL SECTION -->
+    <section id="areas" class="areas-section">
+        <div class="container areas-container">
+            <div class="areas-header">
+                <h2 class="areas-title">
+                    <span class="lang-it">I nostri <span class="h-span">ambienti</span></span>
+                    <span class="lang-en">Our <span class="h-span">spaces</span></span>
+                </h2>
+            </div>
+            
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide">
+                        <div class="slide-image-wrapper">
+                            <img src="assets/terrazza.png" alt="La Terrazza sul Fiume">
+                        </div>
+                        <div class="slide-content">
+                            <h3>
+                                <span class="lang-it">La Terrazza sul Fiume</span>
+                                <span class="lang-en">Riverfront Terrace</span>
+                            </h3>
+                            <p class="lang-it">Goditi la brezza marina e la vista spettacolare sui pescherecci che rientrano al tramonto dalla nostra pedana esterna.</p>
+                            <p class="lang-en">Enjoy the sea breeze and spectacular views of returning fishing boats at sunset from our outdoor platform.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide">
+                        <div class="slide-image-wrapper">
+                            <img src="assets/interno.png" alt="La Sala Interna">
+                        </div>
+                        <div class="slide-content">
+                            <h3>
+                                <span class="lang-it">La Sala Interna</span>
+                                <span class="lang-en">Main Dining Room</span>
+                            </h3>
+                            <p class="lang-it">Un'atmosfera calda e raffinata con arredi in legno, luci accoglienti e dettagli di design d'ispirazione marinara chic.</p>
+                            <p class="lang-en">A warm and refined atmosphere featuring wooden paneling, cozy lights, and chic seaside-inspired design elements.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-slide">
+                        <div class="slide-image-wrapper">
+                            <img src="assets/bar.png" alt="L'Angolo dei Crudi & Bar">
+                        </div>
+                        <div class="slide-content">
+                            <h3>
+                                <span class="lang-it">L'Angolo dei Crudi & Cocktail Bar</span>
+                                <span class="lang-en">Raw Bar & Cocktails</span>
+                            </h3>
+                            <p class="lang-it">Sediti al bancone di marmo per ammirare la preparazione dal vivo di ostriche, tartare e i nostri cocktail botanici.</p>
+                            <p class="lang-en">Sit at the marble bar to watch live preparation of oysters, tartares, and our signatures botanical cocktails.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation arrows -->
+                <button class="carousel-arrow prev" id="carouselPrev" aria-label="Slide precedente / Previous slide">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M15 19L8 12L15 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <button class="carousel-arrow next" id="carouselNext" aria-label="Prossima slide / Next slide">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DECOR & VIBE STORY -->
+    <section class="decor-section">
+        <div class="container decor-container">
+            <div class="decor-card">
+                <div class="decor-image-wrapper">
+                    <img src="assets/decor.png" alt="Dettagli Osteria La Giò">
+                </div>
+                <div class="decor-content">
+                    <h2 class="lang-it">Stile Marinaresco Elegante</h2>
+                    <h2 class="lang-en">Elegant Seaside Vibe</h2>
+                    <p class="lang-it">Ogni angolo di La Giò racconta una storia legata al mare. I toni del blu cobalto si intrecciano con la texture calda dei legni recuperati e i dettagli in ottone lucido. Candele accese, lanterne soffuse e una selezione musicale acustica dal vivo nei fine settimana creano un'atmosfera sospesa nel tempo, perfetta per cene romantiche e ritrovi intimi.</p>
+                    <p class="lang-en">Every corner of La Giò whispers stories of the sea. Cobalt blue accents intertwine with the warm textures of reclaimed wood and polished brass details. Flickering candles, soft lanterns, and selected live acoustic music during weekends cultivate a timeless atmosphere, ideal for romantic dinners and intimate gatherings.</p>
+                    <a href="https://www.instagram.com/lagio_osteriadimare/" target="_blank" class="cta-btn secondary">
+                        <span class="lang-it">Seguici su Instagram</span><span class="lang-en">Follow us on Instagram</span>
+                        <svg class="cta-arrow" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUISINE SHOWCASE -->
+    <section id="cuisine" class="cuisine-section">
+        <div class="container cuisine-container">
+            <div class="cuisine-grid">
+                <div class="cuisine-info">
+                    <p class="section-tag lang-it">PESCATO FRESCO</p>
+                    <p class="section-tag lang-en">FRESHLY CAUGHT</p>
+                    <h2 class="section-title">
+                        <span class="lang-it">La filosofia del mare <span class="h-span">nel piatto</span></span>
+                        <span class="lang-en">Pure maritime culinary <span class="h-span">philosophy</span></span>
+                    </h2>
+                    <p class="cuisine-desc lang-it">La nostra cucina celebra la freschezza e la provenienza. Selezioniamo solo pescato locale da barche di Fiumicino, garantendo la massima qualità dal mare alla tavola. I nostri piatti uniscono sapori della tradizione laziale a tocchi contemporanei.</p>
+                    <p class="cuisine-desc lang-en">Our kitchen celebrates absolute freshness and local sourcing. We source only wild, locally caught fish from Fiumicino's traditional boats, ensuring maximum quality from sea to table. Our recipes blend Lazio's coastal heritage with modern touches.</p>
+                    
+                    <div class="signature-dishes">
+                        <h4 class="lang-it">Specialità della casa:</h4>
+                        <h4 class="lang-en">Chef's specialties:</h4>
+                        <ul>
+                            <li>
+                                <strong class="lang-it">Gran Crudo La Giò:</strong>
+                                <strong class="lang-en">La Giò Seafood Crudo:</strong>
+                                <span class="lang-it">Selezione di scampi, gamberi rossi e tartare del giorno.</span>
+                                <span class="lang-en">Selection of local scampi, red prawns, and tartare of the day.</span>
+                            </li>
+                            <li>
+                                <strong class="lang-it">Spaghettoni alle Vongole:</strong>
+                                <strong class="lang-en">Clam Spaghettoni:</strong>
+                                <span class="lang-it">Con bottarga locale grattugiata fresca e scorza di limone.</span>
+                                <span class="lang-en">With fresh local bottarga and organic lemon zest.</span>
+                            </li>
+                            <li>
+                                <strong class="lang-it">Polpo Arrostito:</strong>
+                                <strong class="lang-en">Roasted Octopus:</strong>
+                                <span class="lang-it">Su crema di patate novelle, guanciale croccante e salicornia.</span>
+                                <span class="lang-en">On baby potato cream, crispy guanciale, and sea asparagus.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="cuisine-ctas">
+                        <button class="cta-btn reserve-trigger">
+                            <span class="lang-it">Prenota</span><span class="lang-en">Reserve</span>
+                            <svg class="cta-arrow" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </button>
+                        <a href="assets/food.png" target="_blank" class="cta-btn secondary">
+                            <span class="lang-it">Sfoglia il Menu</span><span class="lang-en">View Menu</span>
+                            <svg class="cta-arrow" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="cuisine-image">
+                    <img src="assets/food.png" alt="Cucina di pesce La Giò Fiumicino">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GROUPS & PRIVATIZATION -->
+    <section id="privatization" class="privatization-section">
+        <div class="container privatization-container">
+            <div class="privatization-card">
+                <div class="privatization-image-wrapper">
+                    <img src="assets/interno.png" alt="Eventi Privati La Giò">
+                </div>
+                <div class="privatization-content">
+                    <h2 class="lang-it">Gruppi & <span class="h-span">privatizzazione</span></h2>
+                    <h2 class="lang-en">Groups & <span class="h-span">privatization</span></h2>
+                    
+                    <div class="capacity-stats">
+                        <div class="stat-item">
+                            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M23 21V19C22.9985 18.1759 22.7268 17.3787 22.2268 16.731C21.7268 16.0833 21.0264 15.6209 20.23 15.42M16 3.13C16.8044 3.32429 17.514 3.79153 18.0163 4.45789C18.5186 5.12424 18.7844 5.94936 18.77 6.8C18.7844 7.65064 18.5186 8.47576 18.0163 9.14211C17.514 9.80847 16.8044 10.2757 16 10.47M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div>
+                                <span class="stat-num">150</span>
+                                <span class="stat-label lang-it">Aperitivo / Buffet</span>
+                                <span class="stat-label lang-en">Cocktail / Standing</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 3H21M4 21H20M9 21V9C9 7.89543 9.89543 7 11 7H13C14.1046 7 15 7.89543 15 9V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <div>
+                                <span class="stat-num">80</span>
+                                <span class="stat-label lang-it">Posti Seduti</span>
+                                <span class="stat-label lang-en">Seated Banquet</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="lang-it">Che si tratti di un compleanno speciale, un anniversario di famiglia, un evento aziendale o una laurea, offriamo la possibilità di privatizzare parzialmente o totalmente la nostra terrazza o sala interna. Menù personalizzati a base di pesce freschissimo, allestimenti su misura e un servizio impeccabile renderanno il tuo evento unico.</p>
+                    <p class="lang-en">Whether a special birthday, family anniversary, corporate gather, or graduation dinner, we offer partial or complete venue buyout options for our riverfront terrace or main room. Custom fresh seafood menus, tailored table setups, and flawless hospitality will make your event truly memorable.</p>
+                    
+                    <div class="priv-ctas">
+                        <button class="cta-btn reserve-trigger">
+                            <span class="lang-it">Richiedi un Preventivo</span><span class="lang-en">Request a Quote</span>
+                            <svg class="cta-arrow" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </button>
+                        <a href="assets/interno.png" target="_blank" class="cta-btn secondary">
+                            <span class="lang-it">Scarica Brochure</span><span class="lang-en">Download Brochure</span>
+                            <svg class="cta-arrow" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section id="gallery" class="gallery-section">
+        <div class="container gallery-container">
+            <div class="gallery-header">
+                <h2 class="gallery-title">
+                    <span class="lang-it">Galleria <span class="h-span">di immagini</span></span>
+                    <span class="lang-en">Image <span class="h-span">gallery</span></span>
+                </h2>
+            </div>
+            
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-index="0">
+                    <img src="assets/hero.png" alt="Tramonto sul fiume Fiumicino">
+                    <div class="gallery-overlay">
+                        <svg class="zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="assets/terrazza.png" alt="Terrazza all'aperto">
+                    <div class="gallery-overlay">
+                        <svg class="zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="assets/interno.png" alt="Sala interna osteria">
+                    <div class="gallery-overlay">
+                        <svg class="zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="assets/bar.png" alt="Cocktail & crudi bar">
+                    <div class="gallery-overlay">
+                        <svg class="zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="assets/food.png" alt="Crudo di gamberi rossi">
+                    <div class="gallery-overlay">
+                        <svg class="zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="assets/decor.png" alt="Dettagli arredi marinareschi">
+                    <div class="gallery-overlay">
+                        <svg class="zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <!-- Col 1: Brand -->
+            <div class="footer-col brand-col">
+                <h3 class="footer-logo">LA GIÒ</h3>
+                <p class="footer-tagline">OSTERIA DI MARE</p>
+                <p class="footer-desc lang-it">Un'autentica osteria di mare sul Tevere a Fiumicino, dove la freschezza del pesce è la nostra firma.</p>
+                <p class="footer-desc lang-en">An authentic riverfront osteria in Fiumicino, where the freshness of our catch is our signature.</p>
+            </div>
+            
+            <!-- Col 2: Opening Hours -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">
+                    <span class="lang-it">Orari di Apertura</span>
+                    <span class="lang-en">Opening Hours</span>
+                </h4>
+                <ul class="footer-hours">
+                    <li>
+                        <strong class="lang-it">Martedì - Domenica:</strong>
+                        <strong class="lang-en">Tuesday - Sunday:</strong>
+                        <span>12:00 - 15:00 / 19:00 - 23:30</span>
+                    </li>
+                    <li>
+                        <strong class="lang-it">Lunedì:</strong>
+                        <strong class="lang-en">Monday:</strong>
+                        <span class="lang-it">Chiuso</span>
+                        <span class="lang-en">Closed</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Address & Contact -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">
+                    <span class="lang-it">Indirizzo & Contatti</span>
+                    <span class="lang-en">Location & Contact</span>
+                </h4>
+                <address class="footer-address">
+                    <a href="https://maps.google.com/?q=Via+Portuense+2489+Fiumicino" target="_blank" class="footer-link">
+                        Via Portuense, 2489<br>
+                        00054 Fiumicino (RM) - Italia
+                    </a>
+                    <br><br>
+                    <a href="tel:+39066504880" class="footer-link">+39 06 650 4880</a><br>
+                    <a href="mailto:info@lagioosteriadimare.it" class="footer-link">info@lagioosteriadimare.it</a>
+                </address>
+            </div>
+
+            <!-- Col 4: Socials -->
+            <div class="footer-col socials-col">
+                <h4 class="footer-col-title">Social</h4>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/lagio_osteriadimare/" target="_blank" class="social-icon-btn" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 La Giò Osteria di Mare. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#"><span class="lang-it">Privacy Policy</span><span class="lang-en">Privacy Policy</span></a>
+                <a href="#"><span class="lang-it">Cookie Policy</span><span class="lang-en">Cookie Policy</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="modalClose" aria-label="Chiudi finestra / Close modal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            
+            <div class="modal-body" id="modalFormBody">
+                <h3 class="modal-title">
+                    <span class="lang-it">Prenota un Tavolo</span>
+                    <span class="lang-en">Reserve a Table</span>
+                </h3>
+                <p class="modal-subtitle">
+                    <span class="lang-it">Fino a 12 persone. Riceverai conferma immediata via SMS ed Email.</span>
+                    <span class="lang-en">Up to 12 guests. Instant confirmation via SMS and Email.</span>
+                </p>
+                
+                <form id="bookingForm" class="booking-form">
+                    <!-- Date and Time -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookDate">
+                                <span class="lang-it">Data</span><span class="lang-en">Date</span>
+                            </label>
+                            <input type="date" id="bookDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookTime">
+                                <span class="lang-it">Orario</span><span class="lang-en">Time</span>
+                            </label>
+                            <select id="bookTime" required>
+                                <option value="" disabled selected><span class="lang-it">Seleziona...</span><span class="lang-en">Select...</span></option>
+                                <optgroup label="Pranzo / Lunch">
+                                    <option value="12:00">12:00</option>
+                                    <option value="12:30">12:30</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="14:00">14:00</option>
+                                </optgroup>
+                                <optgroup label="Cena / Dinner">
+                                    <option value="19:00">19:00</option>
+                                    <option value="19:30">19:30</option>
+                                    <option value="20:00">20:00</option>
+                                    <option value="20:30">20:30</option>
+                                    <option value="21:00">21:00</option>
+                                    <option value="21:30">21:30</option>
+                                    <option value="22:00">22:00</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Guests and Location Area preference -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookGuests">
+                                <span class="lang-it">Persone</span><span class="lang-en">Guests</span>
+                            </label>
+                            <select id="bookGuests" required>
+                                <option value="1">1</option>
+                                <option value="2" selected>2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookArea">
+                                <span class="lang-it">Ambiente Preferito</span><span class="lang-en">Preferred Area</span>
+                            </label>
+                            <select id="bookArea">
+                                <option value="any"><span class="lang-it">Nessuna preferenza</span><span class="lang-en">No preference</span></option>
+                                <option value="terrace"><span class="lang-it">Terrazza sul Fiume (Esterno)</span><span class="lang-en">Riverfront Terrace (Outdoor)</span></option>
+                                <option value="indoor"><span class="lang-it">Sala Interna</span><span class="lang-en">Main Dining Room (Indoor)</span></option>
+                                <option value="bar"><span class="lang-it">Cocktail & Oyster Bar</span><span class="lang-en">Cocktail & Oyster Bar</span></option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Name and Phone -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookName">
+                                <span class="lang-it">Nome Completo</span><span class="lang-en">Full Name</span>
+                            </label>
+                            <input type="text" id="bookName" placeholder="Mario Rossi" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookPhone">
+                                <span class="lang-it">Numero di Cellulare</span><span class="lang-en">Mobile Number</span>
+                            </label>
+                            <input type="tel" id="bookPhone" placeholder="+39 333 1234567" required>
+                        </div>
+                    </div>
+
+                    <!-- Email and Notes -->
+                    <div class="form-group">
+                        <label for="bookEmail">Email</label>
+                        <input type="email" id="bookEmail" placeholder="mario.rossi@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookNotes">
+                            <span class="lang-it">Note Particolari (Allergie, Intolleranze, ecc.)</span>
+                            <span class="lang-en">Special Requests (Allergies, Kids, etc.)</span>
+                        </label>
+                        <textarea id="bookNotes" rows="2" placeholder="..."></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="cta-btn submit-btn">
+                        <span class="lang-it">Conferma Prenotazione</span><span class="lang-en">Confirm Booking</span>
+                        <svg class="cta-arrow" viewBox="0 0 16 16" fill="none"><path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Confirmation Success screen (hidden initially) -->
+            <div class="modal-body success-body" id="modalSuccessBody" style="display: none;">
+                <div class="success-icon-wrapper">
+                    <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <h3 class="modal-title">
+                    <span class="lang-it">Tavolo Prenotato!</span>
+                    <span class="lang-en">Table Reserved!</span>
+                </h3>
+                <p class="success-message">
+                    <span class="lang-it">Grazie, la tua prenotazione è stata registrata con successo. Riceverai a breve una mail con i dettagli ed il riepilogo a:</span>
+                    <span class="lang-en">Thank you, your reservation has been confirmed. You will receive an email shortly with all details at:</span>
+                    <strong id="confirmEmailDisplay">mario.rossi@email.com</strong>
+                </p>
+                <div class="success-summary">
+                    <p><strong><span class="lang-it">Data</span><span class="lang-en">Date</span>:</strong> <span id="confirmDateVal">2026-06-30</span></p>
+                    <p><strong><span class="lang-it">Orario</span><span class="lang-en">Time</span>:</strong> <span id="confirmTimeVal">20:30</span></p>
+                    <p><strong><span class="lang-it">Ospiti</span><span class="lang-en">Guests</span>:</strong> <span id="confirmGuestsVal">2</span></p>
+                    <p><strong><span class="lang-it">Ambiente</span><span class="lang-en">Area</span>:</strong> <span id="confirmAreaVal">Terrazza sul Fiume</span></p>
+                </div>
+                <button class="cta-btn close-success-btn" id="successClose">
+                    <span class="lang-it">Chiudi</span><span class="lang-en">Close</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY LIGHTBOX MODAL -->
+    <div class="lightbox-overlay" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Chiudi galleria / Close gallery">&times;</button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Immagine precedente / Previous image">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" id="lightboxImg" alt="Dettaglio Galleria">
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Prossima immagine / Next image">&#10095;</button>
+    </div>
+
+    <!-- Script Entrypoint -->
+    <script src="js/script.js"></script>
+</body>
+</html>
